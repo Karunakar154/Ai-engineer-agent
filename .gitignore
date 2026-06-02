@@ -1,0 +1,6 @@
+venv/
+.venv/
+.env
+runtime_target.py
+**/__pycache__/
+.vscode/
